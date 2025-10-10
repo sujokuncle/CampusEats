@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Campus Eats - Admin Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+
+<body>
+    <section class="container">
+        <div class="logo">
+            <span>C</span>
+        </div>
+        <div class="title">Campus<span>Eats</span></div>
+        <div class="subtitle">Fresh • Fast • Student-Friendly</div>
+
+        <div class="tabs">
+            <a href="index.html" class="tab" id="student-tab">Student</a>
+            <div class="tab active admin-active" id="admin-tab">Admin</div>
+        </div>
+
+        <div class="page-title">Admin Dashboard Access</div>
+
+        <form id="admin-login-form">
+            <div class="input-box">
+                <label for="admin-email">Email Address <span class="required">*</span></label>
+                <input type="email" id="admin-email" placeholder="Enter admin email" required />
+            </div>
+            <div class="input-box">
+                <label for="admin-password">Password <span class="required">*</span></label>
+                <div class="password-wrapper">
+                    <input type="password" id="admin-password" placeholder="Enter admin password" required />
+                    <i class="fa-regular fa-eye-slash password-toggle" id="toggle-admin-password"></i>
+                </div>
+            </div>
+
+            <div class="forgot-password">
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-admin">Sign In</button>
+        </form>
+
+        <div class="signup">
+            Need help? <a href="#">Contact Support</a>
+        </div>
+
+        <div class="features">
+            <div class="feature green">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Analytics</span>
+                <small>Real-time data</small>
+            </div>
+            <div class="feature orange">
+                <i class="fa-solid fa-utensils"></i>
+                <span>Menu Control</span>
+                <small>Update items</small>
+            </div>
+            <div class="feature yellow">
+                <i class="fa-solid fa-bell"></i>
+                <span>Orders</span>
+                <small>Live tracking</small>
+            </div>
+        </div>
+
+        <div class="kitchen-login">
+            <a href="#">Kitchen Counter Login</a>
+        </div>
+
+    </section>
+
+    <script src="m.js"></script>
+</body>
+
+</html>

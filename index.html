@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusEats - Sign In</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="intro" class="container">
+        <div class="intro-container">
+            <video autoplay muted playsinline id="introvideo">
+                <source src="Images/intro.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="logo-overlay" aria-hidden="true">
+            <img src="Images/logo.png" alt="App Logo">
+        </div>
+    </section>
+
+    <section id="landing-page" style="display: none;">
+        <div class="container">
+            <div class="logo"><span>C</span></div>
+            <div class="title">Campus<span>Eats</span></div>
+            <div class="subtitle">Fresh • Fast • Student-Friendly</div>
+
+            <div class="tabs">
+                <div class="tab active" id="student-tab">Student</div>
+                <a href="ad.html" class="tab" id="admin-tab">Admin</a>
+            </div>
+
+            <form id="login-form">
+                <div class="input-box">
+                    <label>Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                </div>
+                <div class="input-box">
+                    <label>Password <span class="required">*</span></label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                        <i class="fa-regular fa-eye-slash password-toggle" id="toggle-password"></i>
+                    </div>
+                </div>
+
+                <div class="forgot-password">
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <div class="checkbox-wrapper">
+                    <input type="checkbox" id="user-agreement" required>
+                    <label for="user-agreement">
+                        I read and agreed to <a href="#">User Agreement</a> and <a href="#">privacy policy</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn">Sign in</button>
+            </form>
+
+            <div class="divider">
+                <span>Sign in with</span>
+            </div>
+
+            <div class="social-login">
+                <button class="social-btn facebook" type="button">
+                    <i class="fab fa-facebook-f"></i>
+                </button>
+                <button class="social-btn google" type="button">
+                    <i class="fab fa-google"></i>
+                </button>
+                <button class="social-btn twitter" type="button">
+                    <i class="fab fa-twitter"></i>
+                </button>
+            </div>
+
+            <div class="signup">
+                Don't have an account? <a href="sup.html" class="signup-link">Sign Up</a>
+            </div>
+
+            <div class="features">
+                <div class="feature green">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Quick Order</span>
+                    <small>5 min pickup</small>
+                </div>
+                <div class="feature orange">
+                    <i class="fa-solid fa-qrcode"></i>
+                    <span>QR Pickup</span>
+                    <small>Scan & go</small>
+                </div>
+                <div class="feature yellow">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Fresh Daily</span>
+                    <small>Local sourced</small>
+                </div>
+            </div>
+
+            <div class="kitchen-login">
+                <a href="#">Kitchen Counter Login</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="m.js"></script>
+</body>
+
+</html>

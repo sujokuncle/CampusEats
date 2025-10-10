@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign Up | Campus Eats</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <section class="container">
+        <div class="logo">
+            <span>C</span>
+        </div>
+        <div class="title">
+            Campus<span>Eats</span>
+        </div>
+        <div class="subtitle">Fresh • Fast • Student-Friendly</div>
+
+        <div class="tabs">
+            <a href="index.html" class="tab" id="student-tab">Student</a>
+            <a href="ad.html" class="tab" id="admin-tab">Admin</a>
+        </div>
+
+        <div class="page-title">Create your account</div>
+
+        <form id="signup-form">
+            <div class="input-box">
+                <label>Full Name <span class="required">*</span></label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+            </div>
+            <div class="input-box">
+                <label>Email Address <span class="required">*</span></label>
+                <input type="email" id="signup-email" placeholder="Enter your email address" required>
+            </div>
+            <div class="input-box">
+                <label>Password <span class="required">*</span></label>
+                <div class="password-wrapper">
+                    <input type="password" id="signup-password" placeholder="Enter your password" required>
+                    <i class="fa-regular fa-eye-slash password-toggle" id="toggle-signup-password"></i>
+                </div>
+            </div>
+            <div class="input-box">
+                <label>Confirm Password <span class="required">*</span></label>
+                <div class="password-wrapper">
+                    <input type="password" id="confirm-password" placeholder="Enter your password" required>
+                    <i class="fa-regular fa-eye-slash password-toggle" id="toggle-confirm-password"></i>
+                </div>
+            </div>
+
+            <div class="checkbox-wrapper">
+                <input type="checkbox" id="signup-agreement" required>
+                <label for="signup-agreement">
+                    I read and agreed to <a href="#">User Agreement</a> and <a href="#">privacy policy</a>
+                </label>
+            </div>
+
+            <button type="submit" class="btn">Sign up</button>
+        </form>
+
+        <div class="divider">
+            <span>Sign up with</span>
+        </div>
+
+        <div class="social-login">
+            <button class="social-btn facebook" type="button">
+                <i class="fab fa-facebook-f"></i>
+            </button>
+            <button class="social-btn google" type="button">
+                <i class="fab fa-google"></i>
+            </button>
+            <button class="social-btn twitter" type="button">
+                <i class="fab fa-twitter"></i>
+            </button>
+        </div>
+
+        <div class="signup">
+            Already have an account? <a href="index.html">Sign In</a>
+        </div>
+
+        <div class="features">
+            <div class="feature green">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Quick Order</span>
+                <small>5 min pickup</small>
+            </div>
+            <div class="feature orange">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>QR Pickup</span>
+                <small>Scan & go</small>
+            </div>
+            <div class="feature yellow">
+                <i class="fa-solid fa-leaf"></i>
+                <span>Fresh Daily</span>
+                <small>Local sourced</small>
+            </div>
+        </div>
+
+        <div class="kitchen-login">
+            <a href="#">Kitchen Counter Login</a>
+        </div>
+    </section>
+
+    <script src="m.js"></script>
+</body>
+
+</html>
